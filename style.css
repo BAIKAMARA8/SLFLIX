@@ -1,0 +1,5 @@
+body { background: #050505; color: white; font-family: -apple-system, system-ui, sans-serif; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+input { background: #111; border: 1px solid rgba(255,255,255,0.1); color: white; padding: 12px; border-radius: 12px; font-size: 13px; outline: none; transition: border 0.3s; }
+input:focus { border-color: #00F2FF; }
+.neon-glow { text-shadow: 0 0 15px rgba(0, 242, 255, 0.4); }
